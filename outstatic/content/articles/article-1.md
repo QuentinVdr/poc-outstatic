@@ -1,6 +1,6 @@
 ---
 title: 'Article 1'
-status: 'draft'
+status: 'published'
 author:
   name: 'Quentin VERDIER'
   picture: 'https://avatars.githubusercontent.com/u/56938113?v=4'
